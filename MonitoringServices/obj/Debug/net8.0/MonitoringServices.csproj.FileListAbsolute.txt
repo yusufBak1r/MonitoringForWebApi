@@ -1,0 +1,12 @@
+C:\Users\yusuf.bakir\source\repos\Reputation\MonitoringServices\bin\Debug\net8.0\MonitoringServices.deps.json
+C:\Users\yusuf.bakir\source\repos\Reputation\MonitoringServices\bin\Debug\net8.0\MonitoringServices.dll
+C:\Users\yusuf.bakir\source\repos\Reputation\MonitoringServices\bin\Debug\net8.0\MonitoringServices.pdb
+C:\Users\yusuf.bakir\source\repos\Reputation\MonitoringServices\obj\Debug\net8.0\MonitoringServices.csproj.AssemblyReference.cache
+C:\Users\yusuf.bakir\source\repos\Reputation\MonitoringServices\obj\Debug\net8.0\MonitoringServices.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yusuf.bakir\source\repos\Reputation\MonitoringServices\obj\Debug\net8.0\MonitoringServices.AssemblyInfoInputs.cache
+C:\Users\yusuf.bakir\source\repos\Reputation\MonitoringServices\obj\Debug\net8.0\MonitoringServices.AssemblyInfo.cs
+C:\Users\yusuf.bakir\source\repos\Reputation\MonitoringServices\obj\Debug\net8.0\MonitoringServices.csproj.CoreCompileInputs.cache
+C:\Users\yusuf.bakir\source\repos\Reputation\MonitoringServices\obj\Debug\net8.0\MonitoringServices.dll
+C:\Users\yusuf.bakir\source\repos\Reputation\MonitoringServices\obj\Debug\net8.0\refint\MonitoringServices.dll
+C:\Users\yusuf.bakir\source\repos\Reputation\MonitoringServices\obj\Debug\net8.0\MonitoringServices.pdb
+C:\Users\yusuf.bakir\source\repos\Reputation\MonitoringServices\obj\Debug\net8.0\ref\MonitoringServices.dll
